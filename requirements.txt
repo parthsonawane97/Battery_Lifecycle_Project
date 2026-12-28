@@ -1,0 +1,6 @@
+customtkinter
+psycopg[binary]
+python-dotenv
+matplotlib
+fastapi
+uvicorn
